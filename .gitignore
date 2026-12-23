@@ -1,0 +1,7 @@
+build/
+__pycache__/
+.venv/
+*.mp4
+*.exr
+*.wav
+.DS_Store
